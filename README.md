@@ -28,7 +28,7 @@ Booking a doctor usually means calling a chamber, waiting on hold, and hoping th
 
 ## Demo accounts
 
-Every demo account is one click away on the **Sign in** page ("Explore with a demo account"). You can also type the credentials:
+The three main demo accounts (Patient, Doctor, Admin) are one click away on the **Sign in** page ("Explore with a demo account"). The other demo accounts can be typed manually:
 
 | Role | Email | Password | What you see |
 |---|---|---|---|
